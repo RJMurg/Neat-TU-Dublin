@@ -18,7 +18,7 @@
   acknowledgments-alignment: left + horizon,
   introduction: none,
   description: none,
-  declaration-signature: "../figures/signature.png",
+  declaration-signature: image("signature.png", width: 100pt),
   show-declaration: true,
   keywords: (),
   abbreviations: (),
@@ -239,15 +239,17 @@
       #v(2em)
 
       // I'm the goat lol
-      #table(
-        image(declaration-signature, width: 100pt),
-        stroke: (
-          bottom: 1pt + colors.secondary,
-          left: none,
-          right: none,
-          top: none,
+      #if declaration-signature != none {
+        table(
+          declaration-signature,
+          stroke: (
+            bottom: 1pt + colors.secondary,
+            left: none,
+            right: none,
+            top: none,
+          )
         )
-        )
+      }
       \
       #authors.map(author => author.name).join(", ")
       \

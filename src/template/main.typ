@@ -16,7 +16,7 @@
   ),
   // This comma at the end is vital or it will not compile as it does not stay as an array
   supervisors: ("Dr. Serious Person",),
-  declaration-signature: "./template/figures/signature.png",
+  declaration-signature: image("figures/signature.png", width: 100pt),
   is-thesis: true,
   thesis-type: [Project Report],
   abbreviations: abbreviations,

@@ -1,6 +1,6 @@
 [package]
 name = "neat-tu-dublin"
-version = "1.0.0"
+version = "1.0.1"
 compiler = "0.13.1"
 entrypoint = "src/neat-tu-dublin.typ"
 authors = ["Ruán Murgatroyd <https://github.com/rjmurg>"]
